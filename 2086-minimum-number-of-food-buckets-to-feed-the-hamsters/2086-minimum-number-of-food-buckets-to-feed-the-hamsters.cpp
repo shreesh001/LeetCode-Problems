@@ -48,7 +48,6 @@ public:
 
             }
         }
-        cout<<hamsters<<"\n";
         return res;
     }
 };
