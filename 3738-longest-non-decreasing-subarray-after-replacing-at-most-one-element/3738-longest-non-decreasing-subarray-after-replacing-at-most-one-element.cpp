@@ -1,23 +1,39 @@
 class Solution {
 public:
     int longestSubarray(vector<int>& nums) {
-        int n = nums.size();
-        int ans = 1, pre = 0;
-        int l = 0;
-        while (l < n) {
-            int r = l;
-            while (r + 1 < n && nums[r] <= nums[r + 1]) {
-                ++r;
+        int n=nums.size();
+
+        int prevsrt=-1;
+        int prevend=-1;
+        int r=0;
+        int l=0;
+        int len=0;
+
+        while(r<n){
+            while(r+1<n && nums[r]<=nums[r+1]){
+                r++;
             }
-            int len = r - l + 1;
-            ans = max(ans, min(n, len + 1));
-            if (l > 0 && (pre == 1 || len == 1 || nums[l - 2] <= nums[l] ||
-                          nums[l - 1] <= nums[l + 1])) {
-                ans = max(ans, pre + len);
+            if (prevsrt!=-1){
+                int prev_end_el=nums[prevend];
+                int curr_srt_el=nums[l];
+                if (prevend-1>=0){
+                    if (nums[prevend-1]<=curr_srt_el){
+                        len=max(len,r-l+1+prevend-prevsrt+1);
+                    }
+                }
+                if (l+1<=r){
+                    if (prev_end_el<=nums[l+1]){
+                        len=max(len,r-l+1+prevend-prevsrt+1);
+                    }
+                }
             }
-            pre = len;
-            l = r + 1;
+            prevsrt=l;
+            prevend=r;
+            len=max(len,r-l+2);
+            r++;
+            l=r;
         }
-        return ans;
+        if (len>n) len=n;
+        return len;
     }
 };
