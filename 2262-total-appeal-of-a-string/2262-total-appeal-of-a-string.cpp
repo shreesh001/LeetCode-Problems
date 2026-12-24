@@ -1,14 +1,14 @@
 class Solution {
 public:
     long long appealSum(string s) {
-        vector<int> last(26, -1);
-        int n = s.size();
-        long long ans = 0;
-        for (int i = 0; i < n; i++) {
-            int c = s[i] - 'a';
-            ans += 1LL * (i - last[c]) * (n - i);
-            last[c] = i;
+        long long n=s.size();
+
+        vector<long long>lastseen(26,-1);
+        long long res=0;
+        for (long long i=0;i<n;i++){
+            res+=(i+1-(lastseen[s[i]-'a']+1))*(n-i);
+            lastseen[s[i]-'a']=i;
         }
-        return ans;
+        return res;
     }
 };
