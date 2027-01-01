@@ -684,6 +684,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/shreesh001/LeetCode-Problems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/shreesh001/LeetCode-Problems/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/shreesh001/LeetCode-Problems/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/shreesh001/LeetCode-Problems/tree/master/0278-first-bad-version) |
 | [0493-reverse-pairs](https://github.com/shreesh001/LeetCode-Problems/tree/master/0493-reverse-pairs) |
 | [1201-ugly-number-iii](https://github.com/shreesh001/LeetCode-Problems/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shreesh001/LeetCode-Problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -942,4 +943,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/shreesh001/LeetCode-Problems/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shreesh001/LeetCode-Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
